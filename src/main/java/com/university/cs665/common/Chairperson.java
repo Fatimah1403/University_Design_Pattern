@@ -4,7 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Chairperson class
+ * Chairperson concrete class
  */
 public class Chairperson extends Person {
     private List<String> notifications;
